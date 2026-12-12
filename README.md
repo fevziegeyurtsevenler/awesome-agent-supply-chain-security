@@ -43,6 +43,7 @@ fast, and scattered across vendor blogs. This list gathers it in one place.
 
 ## Scanners & Tools
 
+- [agent-contracts/skill-preflight](https://github.com/agent-contracts/skill-preflight) - Static pre-install checks for agent skills and MCP configuration, with per-skill token budgets and SARIF reports.
 - [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) - Security scanner for AI agent skills; covers homoglyph/RTL/zero-width and more.
 - [snyk/agent-scan](https://github.com/snyk/agent-scan) - Security scanner for AI agents, MCP servers and agent skills (successor to invariantlabs-ai/mcp-scan).
 - [cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) - Scanner for agent skills; added invisible-Unicode (Tags-block) detection in 2026.
