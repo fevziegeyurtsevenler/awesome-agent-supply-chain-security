@@ -51,6 +51,7 @@ fast, and scattered across vendor blogs. This list gathers it in one place.
 - [trailofbits/mcp-context-protector](https://github.com/trailofbits/mcp-context-protector) - Runtime security wrapper for MCP that mediates tool calls.
 - [hashgraph-online/hol-guard](https://github.com/hashgraph-online/hol-guard) - Guard for agent skills / prompt-injection and exfiltration patterns.
 - [getagentseal/agentseal](https://github.com/getagentseal/agentseal) - Agent-extension vetting/sealing tool.
+- [michaelcgood/raivana](https://github.com/michaelcgood/raivana) - Local, offline scanner for MCP client configs that finds server combinations giving one agent session private data, untrusted input and egress (the lethal trifecta), and generates a fail-closed Claude Code hook, Cedar/Rego policy and an AuthZEN decision point to block them.
 - [uncloak](https://github.com/fevziegeyurtsevenler/uncloak) - Zero-dependency, **multilingual** scanner for hidden prompt injection & supply-chain risks in Skills, MCP configs and rules files; decodes invisible Unicode, maps findings to OWASP/ATLAS, emits SARIF.
 - [llm-security-skills](https://github.com/fevziegeyurtsevenler/llm-security-skills) - Agent Skills that turn a coding agent into an LLM security reviewer (prompt-injection testing, OWASP LLM Top 10 audit, MCP/RAG review, KVKK/PII), EN + TR.
 
