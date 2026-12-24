@@ -99,6 +99,7 @@ Not extension-specific, but foundational for testing and defending the agents th
 - [AltaySec/turkish-llm-injection](https://huggingface.co/datasets/AltaySec/turkish-llm-injection) - Turkish-language prompt-injection dataset (non-English coverage is a common blind spot).
 - [prompt-injection-corpus](https://github.com/fevziegeyurtsevenler/prompt-injection-corpus) - Multilingual (EN+TR) prompt-injection & jailbreak technique corpus, each entry paired with its defense.
 - [skills-in-the-wild dataset](https://github.com/fevziegeyurtsevenler/skills-in-the-wild) - Labeled findings over real public agent extensions.
+- [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) - Open database of real-world AI agent security incidents; 36 records are tagged agent supply chain (e.g. Nx s1ngularity, Shai-Hulud, the backdoored LiteLLM release) and 31 MCP, each with a primary source and a confirmed-harm flag.
 
 ## Defense Guidance
 
