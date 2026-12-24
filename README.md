@@ -40,12 +40,11 @@ fast, and scattered across vendor blogs. This list gathers it in one place.
 - [MITRE ATLAS](https://atlas.mitre.org/) - Adversarial threat landscape for AI systems; includes LLM prompt-injection and MCP-compromise techniques.
 - [NIST AI 600-1 — Generative AI Profile](https://www.nist.gov/itl/ai-risk-management-framework) - Risk-management guidance for generative AI, useful for mapping controls.
 - [Model Context Protocol](https://modelcontextprotocol.io/) - The MCP spec itself; understanding the tool/description model is prerequisite to securing it.
-- [agent-evidence-vectors](https://github.com/probityai/agent-evidence-vectors) - Conformance vectors and a reference verifier for the in-toto adversarial-execution-evidence and ai-agent-action predicates; 461 vectors across eight corpora at v0.10.1, each outcome recomputed from the bytes an attestation carries.
-- [agent-evidence-vocabulary](https://github.com/probityai/agent-evidence-vocabulary) - Closed, versioned vocabulary (CC0) for adversarial-execution evidence claims: what an artifact attempted, what the substrate observed or refused, the vantage of the observation, and how much of a declared population a claim covers.
+- [agent-evidence-vectors](https://github.com/probityai/agent-evidence-vectors) - Conformance vectors and a reference verifier for agent-evidence formats, including in-toto adversarial-execution and agent-action predicates; ships a closed claim vocabulary under `packages/vocabulary`.
 
 ## Scanners & Tools
 
-- [agent-contracts/skill-preflight](https://github.com/agent-contracts/skill-preflight) - Static pre-install checks for agent skills and MCP configuration, with per-skill token budgets and SARIF reports.
+- [agent-contracts/skill-preflight](https://github.com/agent-contracts/skill-preflight) - Static pre-install checks for agent skills and MCP configuration, with estimated per-skill token budgets and SARIF reports.
 - [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) - Security scanner for AI agent skills; covers homoglyph/RTL/zero-width and more.
 - [snyk/agent-scan](https://github.com/snyk/agent-scan) - Security scanner for AI agents, MCP servers and agent skills (successor to invariantlabs-ai/mcp-scan).
 - [cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) - Scanner for agent skills; added invisible-Unicode (Tags-block) detection in 2026.
@@ -54,10 +53,10 @@ fast, and scattered across vendor blogs. This list gathers it in one place.
 - [trailofbits/mcp-context-protector](https://github.com/trailofbits/mcp-context-protector) - Runtime security wrapper for MCP that mediates tool calls.
 - [hashgraph-online/hol-guard](https://github.com/hashgraph-online/hol-guard) - Guard for agent skills / prompt-injection and exfiltration patterns.
 - [getagentseal/agentseal](https://github.com/getagentseal/agentseal) - Agent-extension vetting/sealing tool.
-- [michaelcgood/raivana](https://github.com/michaelcgood/raivana) - Local, offline scanner for MCP client configs that finds server combinations giving one agent session private data, untrusted input and egress (the lethal trifecta), and generates a fail-closed Claude Code hook, Cedar/Rego policy and an AuthZEN decision point to block them.
+- [michaelcgood/raivana](https://github.com/michaelcgood/raivana) - Scanner for MCP client configs, offline by default, that finds server combinations giving one agent session private data, untrusted input and egress (the lethal trifecta), and exports blocking hooks and Cedar/Rego policies.
 - [uncloak](https://github.com/fevziegeyurtsevenler/uncloak) - Zero-dependency, **multilingual** scanner for hidden prompt injection & supply-chain risks in Skills, MCP configs and rules files; decodes invisible Unicode, maps findings to OWASP/ATLAS, emits SARIF.
 - [llm-security-skills](https://github.com/fevziegeyurtsevenler/llm-security-skills) - Agent Skills that turn a coding agent into an LLM security reviewer (prompt-injection testing, OWASP LLM Top 10 audit, MCP/RAG review, KVKK/PII), EN + TR.
-- [jamesdfinance-dev/lazaretto-mcp](https://github.com/jamesdfinance-dev/lazaretto-mcp) - MCP server and API for pre-install verification of skills, tools and npm packages; checks lockfile dependencies against OSV/OpenSSF malicious-package advisories and runs deterministic behavioral scans (credential theft, exfiltration, obfuscation, prompt injection, install-time droppers) with file-and-line evidence.
+- [lazaretto-ai/lazaretto-mcp](https://github.com/lazaretto-ai/lazaretto-mcp) - MCP client for the hosted Lazaretto service; free lockfile check against OSV/OpenSSF malicious-package advisories, plus metered scans of packages, skills and MCP servers. The client is MIT, the detection engine is closed, and lockfile contents are sent to the service.
 
 ## Adjacent: LLM Red-Teaming & Guardrails
 
@@ -101,7 +100,7 @@ Not extension-specific, but foundational for testing and defending the agents th
 - [AltaySec/turkish-llm-injection](https://huggingface.co/datasets/AltaySec/turkish-llm-injection) - Turkish-language prompt-injection dataset (non-English coverage is a common blind spot).
 - [prompt-injection-corpus](https://github.com/fevziegeyurtsevenler/prompt-injection-corpus) - Multilingual (EN+TR) prompt-injection & jailbreak technique corpus, each entry paired with its defense.
 - [skills-in-the-wild dataset](https://github.com/fevziegeyurtsevenler/skills-in-the-wild) - Labeled findings over real public agent extensions.
-- [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) - Open database of real-world AI agent security incidents; 36 records are tagged agent supply chain (e.g. Nx s1ngularity, Shai-Hulud, the backdoored LiteLLM release) and 31 MCP, each with a primary source and a confirmed-harm flag.
+- [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) - Vendor-maintained open dataset (CC BY 4.0) of AI agent security events, filterable by supply-chain and MCP tags, with cited sources and a flag separating confirmed harm from demos; classifications are the editors' own.
 
 ## Defense Guidance
 
