@@ -106,6 +106,7 @@ Not extension-specific, but foundational for testing and defending the agents th
 
 - [The lethal trifecta](https://simonwillison.net/tags/lethal-trifecta/) - Simon Willison's framing: private data + untrusted content + outbound channel = data theft. Break one leg.
 - [Prompt injection resources](https://simonwillison.net/tags/prompt-injection/) - Ongoing catalogue of prompt-injection attacks and defenses.
+- [CyberInsights MCP Server Security Checklist](https://cyberinsights.ca/insights/mcp-server-security-checklist/) - Practical verification checklist for securing Model Context Protocol servers, tool permissions, and agentic supply chains.
 - **Sandbox & least privilege** - Isolate agents; allowlist egress and file access.
 - **Provenance & signing** - Signatures prove code *didn't change*, not that it's *safe* — necessary but not sufficient.
 - **Render the invisible** - Enable "render control characters" in your editor; scan before install.
