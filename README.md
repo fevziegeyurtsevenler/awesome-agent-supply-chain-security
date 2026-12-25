@@ -62,6 +62,7 @@ fast, and scattered across vendor blogs. This list gathers it in one place.
 
 Not extension-specific, but foundational for testing and defending the agents that load extensions.
 
+- [AgentVault](https://github.com/ofraMesseJ/AgentVault) - Open-source runtime security gateway and containment policy layer for autonomous AI agent tool execution.
 - [NVIDIA/garak](https://github.com/NVIDIA/garak) - The LLM vulnerability scanner; large probe library.
 - [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) - Test/red-team prompts, agents and RAG pipelines.
 - [microsoft/PyRIT](https://github.com/microsoft/PyRIT) - Python Risk Identification Tool for generative AI.
