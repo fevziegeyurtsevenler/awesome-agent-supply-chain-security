@@ -57,6 +57,7 @@ fast, and scattered across vendor blogs. This list gathers it in one place.
 - [uncloak](https://github.com/fevziegeyurtsevenler/uncloak) - Zero-dependency, **multilingual** scanner for hidden prompt injection & supply-chain risks in Skills, MCP configs and rules files; decodes invisible Unicode, maps findings to OWASP/ATLAS, emits SARIF.
 - [llm-security-skills](https://github.com/fevziegeyurtsevenler/llm-security-skills) - Agent Skills that turn a coding agent into an LLM security reviewer (prompt-injection testing, OWASP LLM Top 10 audit, MCP/RAG review, KVKK/PII), EN + TR.
 - [lazaretto-ai/lazaretto-mcp](https://github.com/lazaretto-ai/lazaretto-mcp) - MCP client for the hosted Lazaretto service; free lockfile check against OSV/OpenSSF malicious-package advisories, plus metered scans of packages, skills and MCP servers. The client is MIT, the detection engine is closed, and lockfile contents are sent to the service.
+- [treecreeper-dev/check](https://github.com/treecreeper-dev/check) - Checks agent skills, plugins and MCP servers against a hosted record of their changes, with security reviews of what changed; runs as a GitHub Action, Claude Code plugin, CLI and MCP server.
 
 ## Adjacent: LLM Red-Teaming & Guardrails
 
